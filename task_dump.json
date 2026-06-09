@@ -1,0 +1,32 @@
+[
+  {
+    "id": "f1ad119f-49d7-4387-9007-8961e48fe2fd",
+    "title": "Initialize Shared Database Schema",
+    "status": "done"
+  },
+  {
+    "id": "c24e8aee-9382-4eb3-8b0f-d11f021da0cc",
+    "title": "Implement Lead Conversion Logic",
+    "status": "done"
+  },
+  {
+    "id": "15c450e4-2591-4e4c-b104-76ff7bacf69a",
+    "title": "Implement Appointment Booking Logic",
+    "status": "done"
+  },
+  {
+    "id": "59c56b5a-7087-42cc-993d-9e92c57f0ec6",
+    "title": "Implement Post-Visit Review Follow-up Logic",
+    "status": "review"
+  },
+  {
+    "id": "5e475b01-2e46-4236-b81a-dc25f0f5e335",
+    "title": "End-to-End Flow Integration & Testing",
+    "status": "done"
+  },
+  {
+    "id": "e5e26131-6baf-45ee-a10c-de48ec4657d4",
+    "title": "Set up KPI Monitoring Dashboard",
+    "status": "review"
+  }
+]
